@@ -1,0 +1,2 @@
+datasets>=3.0.0
+transformers>=4.40.0

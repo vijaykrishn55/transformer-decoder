@@ -7,16 +7,6 @@ class SwiGLU(nn.Module):
     """
     SwiGLU Feed-Forward Network.
 
-    Formula:
-
-        hidden = SiLU(gate_proj(x)) * up_proj(x)
-        output = down_proj(hidden)
-
-    Input shape:
-        [batch, sequence_length, hidden_dim]
-
-    Output shape:
-        [batch, sequence_length, hidden_dim]
     """
 
     def __init__(

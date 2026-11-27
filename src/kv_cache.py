@@ -5,9 +5,6 @@ class KVCache:
     """
     Stores Key and Value tensors during autoregressive generation.
 
-    Expected tensor shape:
-
-        [batch, kv_heads, sequence_length, head_dim]
     """
 
     def __init__(self):

@@ -11,23 +11,6 @@ class TransformerDecoderBlock(nn.Module):
     """
     Pre-Norm Transformer Decoder Block.
 
-    Architecture:
-
-        x
-        │
-        ├── RMSNorm → GQA ──┐
-        │                   │
-        └───────────────────+ → x1
-                            │
-                            ├── RMSNorm → SwiGLU ──┐
-                            │                      │
-                            └──────────────────────+ → output
-
-    Input:
-        [batch, sequence_length, hidden_dim]
-
-    Output:
-        [batch, sequence_length, hidden_dim]
     """
 
     def __init__(

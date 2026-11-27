@@ -8,11 +8,6 @@ class GroupedQueryAttention(nn.Module):
     Grouped Query Attention with Q/K/V projections
     and causal self-attention.
 
-    Input:
-        x -> [batch, sequence_length, hidden_dim]
-
-    Output:
-        [batch, sequence_length, hidden_dim]
     """
 
     def __init__(
@@ -194,11 +189,6 @@ class GroupedQueryAttention(nn.Module):
                 key_positions.unsqueeze(0)
                 > query_positions.unsqueeze(1)
             )
-
-        scores = scores.masked_fill(
-            causal_mask,
-            float("-inf"),
-        )
 
         scores = scores.masked_fill(
             causal_mask,
